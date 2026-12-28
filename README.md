@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/samuel-alves-correa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/open%20to-backend%20internship-8b5cf6?style=flat-square" alt="Open to backend internship">
+  <img src="https://img.shields.io/badge/open%20to-backend%20internship-8b5cf6?style=flat-square">
 </p>
 
 ---
