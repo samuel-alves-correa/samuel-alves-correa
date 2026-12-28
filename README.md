@@ -2,13 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/samuel-alves-correa">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Software+Engineering+student+%40+IFG;Building+backend+with+C%23+and+.NET;Shipping+open-source+tools+for+Claude+Code;Looking+for+a+backend+internship" alt="Typing animation">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Software+Engineering+student+%40+IFG;Building+backend+with+C%23+and+.NET;Shipping+open-source+tools+for+Claude+Code" alt="Typing animation">
   </a>
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/samuel-alves-correa"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/open%20to-backend%20internship-8b5cf6?style=flat-square">
 </p>
 
 ---
